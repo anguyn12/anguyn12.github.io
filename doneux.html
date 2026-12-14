@@ -353,9 +353,35 @@
          through its trigger, then flies away in a direction to reveal the next card. -->
     <div class="stack-cards" id="stackCards">
 
-      <!-- Card 1: Client Data Platform-->
+      <!-- Card 0: Clina (password protected case study) -->
       <div class="stack-trigger" id="stackTrigger0">
-                <div class="stack-card" id="stackCard0">
+        <div class="stack-card" id="stackCard0">
+          <div class="stack-card__media">
+            <img src="./images/clina-thumb.webp" alt="Clina, an AI medical administrator for small clinics" loading="lazy">
+          </div>
+          <div class="stack-card__info">
+            <h3>Clina, an AI Medical Administrator for Small Clinics</h3>
+            <div class="featured-meta"><span class="role-tag">Co-founder · Product, Service and Interaction Design · Engineering</span></div>
+            <p class="featured-desc">Designing and building an AI medical administrator that works within existing clinical systems, learns clinic-specific procedures, and collaborates with healthcare staff. It began as an AI prior authorization platform; research inside a clinic changed what we built.</p>
+            <div class="featured-impact">
+              <p class="featured-meta-label">Highlights</p>
+              <ul>
+                <li>Designed and built two products end to end: a prior authorization platform and a desktop agent</li>
+                <li>Led a service design engagement with a clinic owner, from onsite shadowing to co-design</li>
+                <li>Designed how staff and AI share work: who acts, who approves, and how Clina learns clinic rules</li>
+                <li>Tested on athenahealth, Epic, eClinicalWorks and Office Ally sandbox and test accounts</li>
+              </ul>
+            </div>
+            <div class="featured-card-actions">
+              <a class="button stroke" href="./clina-care.html">View Case Study (password)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 1: Client Data Platform-->
+      <div class="stack-trigger" id="stackTrigger1">
+                <div class="stack-card" id="stackCard1">
           <div class="stack-card__media">
             <img src="./images/cp.png" alt="Client Data Governance Platform" loading="lazy">
           </div>
@@ -383,8 +409,8 @@
       </div>
 
       <!-- Card 2: Walmart -->
-      <div class="stack-trigger" id="stackTrigger1">
-        <div class="stack-card" id="stackCard1">
+      <div class="stack-trigger" id="stackTrigger2">
+        <div class="stack-card" id="stackCard2">
           <div class="stack-card__media">
             <img src="./images/walmart.png" alt="Walmart Pharmacy">
           </div>
@@ -410,8 +436,8 @@
       </div>
 
       <!-- Card 3: Locobe -->
-      <div class="stack-trigger" id="stackTrigger2">
-        <div class="stack-card" id="stackCard2">
+      <div class="stack-trigger" id="stackTrigger3">
+        <div class="stack-card" id="stackCard3">
           <div class="stack-card__media">
             <video src="./assets/locobe.mp4" autoplay loop muted playsinline preload="auto"></video>
           </div>
@@ -427,8 +453,8 @@
       </div>
 
       <!-- Card 4: Hiring Workflow Automation-->
-      <div class="stack-trigger" id="stackTrigger3">
-        <div class="stack-card" id="stackCard3">
+      <div class="stack-trigger" id="stackTrigger4">
+        <div class="stack-card" id="stackCard4">
           <div class="stack-card__media">
             <img src="./assets/how.gif" alt="Hiring Workflow Automation" loading="lazy">
           </div>
@@ -1447,21 +1473,24 @@ It was extremely lucky to have Dawn on my team, and i cannot wait to hear about 
       document.getElementById('stackTrigger1'),
       document.getElementById('stackTrigger2'),
       document.getElementById('stackTrigger3'),
+      document.getElementById('stackTrigger4'),
     ];
     var cards = [
       document.getElementById('stackCard0'),
       document.getElementById('stackCard1'),
       document.getElementById('stackCard2'),
       document.getElementById('stackCard3'),
+      document.getElementById('stackCard4'),
     ];
     if(!triggers[0] || !cards[0]) return;
 
     /* Exit direction per card: [tx vw, ty vh, rotate deg] */
     var exits = [
-      [-120, -60, -18],  /* card 0 → up-left  */
-      [ 120, -60,  18],  /* card 1 → up-right */
-      [-120, -60, -18],  /* card 2 (Locobe) → up-left */
-      [   0,   0,   0],  /* card 3 → never exits */
+      [ 120, -60,  18],  /* card 0 (Clina) → up-right */
+      [-120, -60, -18],  /* card 1 → up-left  */
+      [ 120, -60,  18],  /* card 2 → up-right */
+      [-120, -60, -18],  /* card 3 (Locobe) → up-left */
+      [   0,   0,   0],  /* card 4 → never exits */
     ];
 
     function clamp(v,a,b){ return Math.min(Math.max(v,a),b); }
