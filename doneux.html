@@ -400,7 +400,7 @@
               </ul>
             </div>
             <div class="featured-card-actions">
-              <a class="button stroke" href="https://www.figma.com/proto/gB0q0JqkhXEX0w1eGqFCgX/Prezi?page-id=1000%3A1903&node-id=1000-8578&viewport=-1518%2C-156%2C0.09&t=xOQF9Sdmsp01reNS-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1000%3A8578">View Case Study</a>
+              <a class="button stroke" href="./indeed.html?c=client-data-platform">View Case Study (password)</a>
             </div>
           </div>
         </div>
@@ -475,7 +475,7 @@
               </ul>
             </div>
             <div class="featured-card-actions">
-              <a class="button stroke" href="https://www.figma.com/proto/gB0q0JqkhXEX0w1eGqFCgX/Prezi?node-id=796-3182&viewport=55%2C-146%2C0.06&t=4nvHBvAiakKPnBjK-1&scaling=contain&content-scaling=fixed&starting-point-node-id=796%3A3182&page-id=149%3A15297" target="_blank" rel="noopener">View Case Study</a>
+              <a class="button stroke" href="./indeed.html?c=hiring-workflow">View Case Study (password)</a>
             </div>
           </div>
         </div>
@@ -496,9 +496,9 @@
       <div class="col-four">
         <a href="#" aria-label="Transform A Recruiting Agency case study"
         data-title="Transform A Recruiting Agency"
-        data-link="https://www.figma.com/proto/gB0q0JqkhXEX0w1eGqFCgX/Prezi?page-id=149%3A15296&node-id=150-15411&viewport=-2597%2C331%2C0.12&t=dAqagksZ89DUK5WK-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=150%3A15411"
+        data-link="./indeed.html?c=recruiting-agency"
         data-structured="true"
-        data-btn-label="View Case Study"
+        data-btn-label="View Case Study (password)"
         data-role="Lead Service &amp; Product Designer"
         data-desc="Redesigned Indeed's recruiting service model and built the product ecosystem that enabled enterprise hiring operations to scale across healthcare and trucking industries."
         data-impact="Transformed a failing recruiting service into a scalable enterprise offering|Designed a human + technology service model for hiring operations|Enabled better coordination across sales, recruiting, and operations teams|Established the foundation for future AI-assisted recruiting tools|Led 5 product designers, 1 content designer, and 1 researcher"
@@ -513,9 +513,9 @@
       <div class="col-four">
         <a href="#" aria-label="Partner Developer AI"
         data-title="Partner Developer AI"
-        data-link="https://www.figma.com/proto/XpDf4lCru6H1ZPFhP8f5ut/Knowledge-Assistant-AI-Chatbot?page-id=5%3A227&node-id=94-76097&viewport=-3793%2C681%2C0.2&t=tfMHaKAr6ve8x0sx-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=94%3A76097"
+        data-link="./indeed.html?c=partner-developer-ai"
         data-structured="true"
-        data-btn-label="View Prototype"
+        data-btn-label="View Prototype (password)"
         data-role="Lead Product Designer (Vision &amp; Product Design)"
         data-desc="Defined the vision for an AI-assisted developer platform and delivered the MVP of an AI developer assistant that helps third-party partners integrate with Indeed&#39;s APIs through guided onboarding, automated workflow simulation, and real-time configuration validation."
         data-impact="Designed and delivered the MVP AI developer assistant used to guide partners through API integrations|Introduced the concept of AI-powered developer agents to automate integration workflows|Proposed using MCP (Multi-Context Protocol) to simulate developer integration steps|Reduced reliance on internal support teams for partner onboarding|Accelerated partner time-to-integration through guided automation and real-time validation|Influenced long-term strategy for intelligent developer tools within the partner platform"
@@ -1137,7 +1137,7 @@ It was extremely lucky to have Dawn on my team, and i cannot wait to hear about 
       }
       var finalLink = dataLink || linkEl;
       var btnLabel = (anchor && anchor.getAttribute('data-btn-label')) || 'View Case Study';
-      if(finalLink){ var a = document.createElement('a'); a.href = finalLink; a.className = 'button stroke'; a.textContent = btnLabel; a.target = '_blank'; a.rel='noopener'; detailsWrap.appendChild(a); }
+      if(finalLink){ var a = document.createElement('a'); a.href = finalLink; a.className = 'button stroke'; a.textContent = btnLabel; if(/^https?:/.test(finalLink)){ a.target = '_blank'; a.rel='noopener'; } detailsWrap.appendChild(a); }
 
       grid.appendChild(visual); grid.appendChild(detailsWrap);
       content.appendChild(grid);
