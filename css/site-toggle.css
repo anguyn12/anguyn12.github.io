@@ -1,0 +1,40 @@
+/* Product / Photography switch, top right of doneux.html and photography.html */
+@font-face {
+  font-family: 'Toggle Poppins';
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/poppins/poppins-medium-webfont.woff2') format('woff2');
+}
+.site-toggle {
+  display: inline-flex;
+  box-sizing: border-box;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(11, 15, 26, 0.78);
+  box-shadow: inset 0 0 0 1px rgba(232, 237, 248, 0.24);
+  font-family: 'Toggle Poppins', Poppins, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+}
+.site-toggle a,
+.site-toggle a:visited {
+  padding: 8px 16px;
+  font: inherit !important; /* main.css sets another font on links */
+  border-radius: 999px;
+  color: #e8edf8;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.18s, color 0.18s;
+}
+.site-toggle a:hover { color: #fff; background: rgba(232, 237, 248, 0.14); }
+.site-toggle a[aria-current],
+.site-toggle a[aria-current]:hover { color: #fff; background: #cc005f; }
+.site-toggle a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.site-toggle--corner { position: absolute; top: 20px; right: max(5vw, 20px); z-index: 20; }
+@media (max-width: 480px) {
+  .site-toggle { font-size: 13px; }
+  .site-toggle a, .site-toggle a:visited { padding: 8px 12px; }
+}
+nav > .site-toggle { margin-left: auto; }
